@@ -1,0 +1,365 @@
+            /* إعدادات عامة */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+html{
+    scroll-behavior: smooth;
+}
+        body {
+            background-color: #ffffff  ;
+            color: #f2f2f2;
+            /* line-height: 1.6; */
+            padding: 20px;
+            height: auto;
+            max-width: 100%;
+            overflow:scroll ;
+        }
+
+        /* الهيدر (Header) */
+        header {
+            background-image: url(WhatsApp\ Image\ 2026-10-28\ at\ 17.34.24.jpeg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            min-height: 500px;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+/* button rojo3e */
+.button-rojo3e{
+    background-color: #083a72;
+    border-radius: 20px;
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    cursor: pointer;
+    
+}
+        .main-title {
+            font-size: 40px;
+            margin-bottom: 10px;
+            text-shadow: 2px 3px 5px white;
+            color: white;
+            margin-bottom: 30px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .contact-btn{
+            background-color: #0629506b rgb(6, 41, 80 , 0.85);
+            color: white;
+            padding: 20px 35px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: .3s ease-in-out;
+            border:2px solid #062950;
+        }
+       .contact-btn:hover{
+        background-color: #062950;
+        transform: translateY(-3px);
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgb(0 .0 .0 , 0.3);
+       }
+      
+
+        /* قسم المنتجات */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            border-bottom: 1px solid black;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #ffffff;
+        }
+        #searchInput{
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto 30px;
+            padding: 14px 18px;
+            border: 1px solid #ccc;
+            border-radius: 10px ;
+            font-size: 16px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        #searchInput:focus{
+         border: 2px solid blue;
+         outline: none;
+         box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+         transform: scale(1.02);
+        }
+        /* button prix */
+        .button-filter{
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid black;
+        }
+        .butPhone{
+            background-color: #0056b3;
+            padding: 10px;
+            border: none;
+            color: white;
+            border-radius: 10px;
+            margin: 10px;
+            text-align: center;
+            cursor: pointer;
+            font-size: 18px;
+            /* display: block; */
+           transition: all .5s ease;
+        }
+
+        .butPhone:hover{
+        background-color: white;
+        color: #007bff;
+        transform: scale(1.02);
+        }
+        .butPhone.active{
+            background-color: white;
+            color: #0056b3;
+            border: 2px solid #0056b3;
+            transform: scale(1,05);
+
+        }
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    align-items: stretch;
+}
+     #norResults{
+        text-align: center;
+        color: red;
+        font-size: 40px;
+        margin-top: 20px;
+     }
+        /* بطاقة المنتج */
+        .product-card {
+            min-width: 0;
+        
+            background: #ffffff;
+              padding: 6px;
+            border-radius: 18px;
+            border: 1px solid #102f50;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.02);
+            transition: transform 0.3s ease,box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        background-color: #02060a7c;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            padding: 4px;
+            box-sizing: border-box;
+            display: block;
+            background: #ffffff;
+            border-radius: 12px;
+        }
+
+        .product-info {
+            padding: 18px 6px 12px;
+            text-align: center;
+        flex-grow: 1;
+
+        }
+       /* mowasafat phone  */
+       .phone-details{
+        list-style: none;
+        padding: 0;
+        margin: 12px 0;
+        text-align: right;
+       }
+       .phone-details li{
+        color: #102f50;
+        font-size: 14px;
+        padding: 8px 10px ;
+        border-bottom: 1px solid rgb(255, 255 , 255 , 0.15);
+    }
+        .product-info h3 {
+            font-size: 1.6rem;
+            font-size: 19px;
+            margin-bottom: 5px;
+            color:#102f50;
+        }
+
+        .product-info p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            color: #38bdf8;
+            font-weight: 800;
+            margin-bottom:  15px;
+        }
+
+        /* زر التواصل عبر واتساب */
+        .whatsapp-btn {
+            display: block;
+            background-color: #25d366;
+            color: white;
+ 
+            text-decoration: none;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+            margin: 8px 15px 15px;
+            text-align: center;
+
+            transition: all 0.3s ease;
+           /*  margin: 0 20px 20px 20px;
+            text-align: center; */
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1ebd59;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(37, 211, 102, 0);
+        }
+
+        /* الفوتر (Footer) */
+    .sile-footer{
+        background: linear-gradient(135deg,#31468a,#071020);
+        color: #ffffff;
+        margin-top: 60px;
+        padding: 45px 25px 0;
+        border-radius: 18px 18px 0 0;
+    }
+    .footer-centent{
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        gap: 35px;
+        padding-bottom:35px ;
+    }
+    .footer-centent h3{
+        font-size: 20px;
+        margin-bottom: 15px;
+        color: #93c5fd;
+    }
+  .footer-about p,
+  .footer-centent p{
+    color: #dbeafe;
+    line-height: 1.9;
+  }
+  .footer-links,
+  .footer-contact{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .sile-footer a{
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+   .sile-footer a:hover{
+    color: #60a5fa;
+  }
+  .footer-bottom{
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    padding: 18px;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 14px;
+  }
+  @media(max-width:650px){
+      .footer-centent{
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+      .sile-footer{
+        padding: 30px 20px 0;
+
+      }
+  }
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+  }
+  @media (max-width:600px){
+  .butPhone-filter{
+    gap: 8px;
+    display: flex;
+flex-direction: column;
+gap: 8px;
+  }
+
+    .products-grid{
+        grid-template-columns: 1fr;
+    }
+  }
+  @media(max-width:600px){
+  .button-filter{
+    flex-direction:column ;
+    gap: 8px;
+  }
+  .butPhone{
+    width: 100%;
+    margin: 0;
+  }
+  }
+  .butPhone.active{
+    background-color: white;
+    color: #0056b3;
+    border: 2px solid #0056b3;
+    box-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+    transform: scale(1.1);
+  }
+  /* button in pc  */
+  .button-filter{
+display:flex ;
+flex-direction: row;
+gap: 8px;
+}
+/* button in phone */
+@media(max-width:600px){
+      .button-filter{
+        flex-direction: column;
+      }
+      .butPhone{
+        width: 100%;
+        margin: 0;
+      }
+}
+@media(max-width){
+    .contact-btn{
+        padding: 14px 25px ;
+        font-size: 15px;
+    }
+    header{
+        min-height: 350px;
+        padding: 30px 15px;
+    }
+}
